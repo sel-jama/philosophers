@@ -4,6 +4,8 @@
 
 Two implementations of the dining philosophers problem for the 42 curriculum. Each simulates philosophers competing for forks under timing constraints.
 
+![Sharing the forks. Each philosopher needs the two forks beside their seat to eat.](docs/project-diagram.svg)
+
 ## Compare the implementations
 
 | Version | Concurrency model |
